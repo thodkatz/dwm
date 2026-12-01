@@ -34,7 +34,7 @@ configure_start_apps() {
     ) &
 }
 
-feh --bg-fill best_wallpaper_jazz_2.png
+# wallpaper: screen-layout (dotfiles), run by .xinitrc and Fn+F7, sets it per screen
 
 setxkbmap -v -layout us,gr -option 'grp:alt_shift_toggle'
 
